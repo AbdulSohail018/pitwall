@@ -1,35 +1,35 @@
 # PitWall insights: 2026 season
 
-_Generated 2026-11-26 17:03 UTC from live OpenF1 and Jolpica data. Regenerated automatically after every daily refresh._
+_Generated 2026-11-30 19:27 UTC from live OpenF1 and Jolpica data. Regenerated automatically after every daily refresh._
 
 ## The title fight
 
-- After round 21, **Andrea Kimi Antonelli** (Mercedes) leads with 402 points, 98 ahead of Max Verstappen.
-- 2 races and 0 sprints remain, worth up to 50 points.
+- After round 22, **Andrea Kimi Antonelli** (Mercedes) leads with 427 points, 111 ahead of Max Verstappen.
+- 1 races and 0 sprints remain, worth up to 25 points.
 - Still mathematically in contention: Andrea Kimi Antonelli.
 
 ## Drivers
 
-- 6 different drivers have won a race; Andrea Kimi Antonelli has the most wins (9).
+- 6 different drivers have won a race; Andrea Kimi Antonelli has the most wins (10).
 - Best racecraft: Lance Stroll gains +4.4 places per race from the grid on average.
-- Most reliable front-runner: Andrea Kimi Antonelli, with 1 DNF in 21 starts.
+- Most reliable front-runner: Andrea Kimi Antonelli, with 1 DNF in 22 starts.
 
 ## Teammates
 
-- Most one-sided qualifying battle: ALO over STR at Aston Martin, 17–2.
-- Closest: LIN v LAW at RB F1 Team, 8–10.
+- Most one-sided qualifying battle: ALO over STR at Aston Martin, 18–2.
+- Closest: LIN v LAW at RB F1 Team, 9–10.
 
 ## Car performance
 
-- Fastest car on race pace: **Mercedes**, quickest team in 13 of 21 races and 0.17% clear of Ferrari on average.
+- Fastest car on race pace: **Mercedes**, quickest team in 14 of 22 races and 0.17% clear of Ferrari on average.
 
 ## Tyres
 
-- Median fuel-corrected degradation: Hard 0.070s/lap (170 stints), Medium 0.063s/lap (182 stints) and Soft 0.058s/lap (148 stints).
+- Median fuel-corrected degradation: Hard 0.069s/lap (187 stints), Medium 0.065s/lap (195 stints) and Soft 0.058s/lap (148 stints).
 
 ## Pit stops
 
-- Quickest crew by median pit-lane time: Mercedes (23.34s over 68 stops).
+- Quickest crew by median pit-lane time: Mercedes (23.59s over 72 stops).
 
 ## History
 

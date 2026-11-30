@@ -1,17 +1,24 @@
 {
-  "refreshed_at": "2026-11-26T17:03:05+00:00",
+  "refreshed_at": "2026-11-30T19:27:55+00:00",
   "season": 2026,
   "updated": {
     "jolpica": {
       "schedule_2026": 23,
-      "results_2026": 462,
-      "qualifying_2026": 457,
+      "results_2026": 484,
+      "qualifying_2026": 479,
       "sprint_2026": 132,
-      "pitstops_2026": 860,
+      "pitstops_2026": 901,
       "standings_2026": 25
     },
     "openf1": {
-      "sessions": 31
+      "sessions": 31,
+      "drivers": 22,
+      "laps": 1135,
+      "stints": 63,
+      "pit": 41,
+      "weather": 144,
+      "race_control": 131,
+      "position": 686
     }
   }
 }
