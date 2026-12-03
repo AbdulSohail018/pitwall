@@ -1,6 +1,6 @@
 # PitWall insights: 2026 season
 
-_Generated 2026-12-02 02:55 UTC from live OpenF1 and Jolpica data. Regenerated automatically after every daily refresh._
+_Generated 2026-12-03 07:43 UTC from live OpenF1 and Jolpica data. Regenerated automatically after every daily refresh._
 
 ## The title fight
 
