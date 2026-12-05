@@ -1,6 +1,6 @@
 # PitWall insights: 2026 season
 
-_Generated 2026-12-04 15:00 UTC from live OpenF1 and Jolpica data. Regenerated automatically after every daily refresh._
+_Generated 2026-12-05 15:45 UTC from live OpenF1 and Jolpica data. Regenerated automatically after every daily refresh._
 
 ## The title fight
 
@@ -25,7 +25,7 @@ _Generated 2026-12-04 15:00 UTC from live OpenF1 and Jolpica data. Regenerated a
 
 ## Tyres
 
-- Median fuel-corrected degradation: Hard 0.069s/lap (187 stints), Medium 0.065s/lap (195 stints) and Soft 0.058s/lap (148 stints).
+- Median fuel-corrected degradation: Medium 0.065s/lap (195 stints), Soft 0.058s/lap (148 stints) and Hard 0.069s/lap (187 stints).
 
 ## Pit stops
 
