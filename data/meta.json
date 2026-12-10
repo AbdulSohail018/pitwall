@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-09T21:17:28+00:00",
+  "refreshed_at": "2026-12-10T23:00:52+00:00",
   "season": 2026,
   "updated": {
     "jolpica": {
@@ -11,14 +11,7 @@
       "standings_2026": 25
     },
     "openf1": {
-      "sessions": 31,
-      "drivers": 22,
-      "laps": 1157,
-      "stints": 58,
-      "pit": 36,
-      "weather": 151,
-      "race_control": 163,
-      "position": 605
+      "sessions": 31
     }
   }
 }
