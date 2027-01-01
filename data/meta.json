@@ -1,17 +1,17 @@
 {
-  "refreshed_at": "2026-12-31T14:42:50+00:00",
-  "season": 2026,
+  "refreshed_at": "2027-01-01T15:06:05+00:00",
+  "season": 2027,
   "updated": {
     "jolpica": {
-      "schedule_2026": 23,
-      "results_2026": 506,
-      "qualifying_2026": 501,
-      "sprint_2026": 132,
-      "pitstops_2026": 937,
-      "standings_2026": 25
+      "schedule_2027": 0,
+      "results_2027": 0,
+      "qualifying_2027": 0,
+      "sprint_2027": 0,
+      "pitstops_2027": 0,
+      "standings_2027": 0
     },
     "openf1": {
-      "sessions": 31
+      "sessions": 34
     }
   }
 }
